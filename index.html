@@ -1,0 +1,1371 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indus Cover Services | Insurance & Loan Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Global Styles - Indus Cover Branding */
+        :root {
+            --primary: #1a56db; /* Indus Blue */
+            --secondary: #0d9488; /* Teal Green */
+            --accent: #f59e0b; /* Amber Gold */
+            --light: #f8f9fa;
+            --dark: #111827;
+            --gray: #6b7280;
+            --indus-blue: #1a56db;
+            --indus-gold: #f59e0b;
+            --indus-teal: #0d9488;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            box-shadow: 0 2px 5px rgba(26, 86, 219, 0.2);
+        }
+        
+        .btn:hover {
+            background: #1e40af;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(26, 86, 219, 0.3);
+        }
+        
+        .btn-secondary {
+            background: var(--secondary);
+            box-shadow: 0 2px 5px rgba(13, 148, 136, 0.2);
+        }
+        
+        .btn-secondary:hover {
+            background: #0f766e;
+            box-shadow: 0 4px 8px rgba(13, 148, 136, 0.3);
+        }
+        
+        .btn-accent {
+            background: var(--accent);
+            box-shadow: 0 2px 5px rgba(245, 158, 11, 0.2);
+        }
+        
+        .btn-accent:hover {
+            background: #d97706;
+            box-shadow: 0 4px 8px rgba(245, 158, 11, 0.3);
+        }
+        
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo h1 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 30px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .mobile-toggle {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #1e40af 100%);
+            color: white;
+            padding: 160px 0 100px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 650px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .hero-btns {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .hero-pattern {
+            position: absolute;
+            top: 0;
+            right: -100px;
+            opacity: 0.1;
+            height: 500px;
+        }
+        
+        /* Services Section */
+        .services {
+            background: white;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(26, 86, 219, 0.1);
+            border-color: var(--primary);
+        }
+        
+        .service-icon {
+            background: var(--primary);
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .service-icon i {
+            font-size: 2.5rem;
+            color: white;
+        }
+        
+        .service-content {
+            padding: 30px;
+        }
+        
+        .service-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+        
+        /* Why Choose Us */
+        .why-choose {
+            background: linear-gradient(135deg, #f0f7ff 0%, #e6f7ff 100%);
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature {
+            text-align: center;
+            padding: 30px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 1px solid #e5e7eb;
+            transition: all 0.3s;
+        }
+        
+        .feature:hover {
+            border-color: var(--secondary);
+            transform: translateY(-5px);
+        }
+        
+        .feature i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+        
+        .feature h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            background: white;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+            position: relative;
+            border-left: 4px solid var(--accent);
+            transition: all 0.3s;
+        }
+        
+        .testimonial:hover {
+            box-shadow: 0 10px 20px rgba(26, 86, 219, 0.1);
+            transform: translateY(-5px);
+        }
+        
+        .testimonial::before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 4rem;
+            color: var(--secondary);
+            opacity: 0.1;
+            font-family: Georgia, serif;
+        }
+        
+        .testimonial p {
+            margin-bottom: 20px;
+            font-style: italic;
+            font-size: 1.05rem;
+        }
+        
+        .client {
+            display: flex;
+            align-items: center;
+        }
+        
+        .client-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-right: 15px;
+            background: var(--light);
+            border: 2px solid var(--primary);
+        }
+        
+        .client-info h4 {
+            margin-bottom: 5px;
+            color: var(--primary);
+        }
+        
+        .client-info p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, var(--primary) 0%, #1e40af 100%);
+            color: white;
+        }
+        
+        .contact-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+        }
+        
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .contact-details {
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            margin-bottom: 20px;
+        }
+        
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            flex-shrink: 0;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .contact-text h4 {
+            margin-bottom: 5px;
+        }
+        
+        .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            color: var(--dark);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: border 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(26, 86, 219, 0.1);
+        }
+        
+        .form-group textarea {
+            height: 150px;
+            resize: vertical;
+        }
+        
+        /* Branch Locations */
+        .branches {
+            margin-top: 30px;
+        }
+        
+        .branch {
+            margin-bottom: 15px;
+            padding: 15px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 8px;
+            border-left: 3px solid var(--accent);
+        }
+        
+        .branch h4 {
+            color: var(--accent);
+            margin-bottom: 5px;
+        }
+        
+        .branch p {
+            font-size: 0.95rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-logo h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-links h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            color: white;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        /* Live Chat */
+        .chat-widget {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 350px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            overflow: hidden;
+            z-index: 1000;
+            display: none;
+            flex-direction: column;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .chat-header {
+            background: var(--primary);
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+        
+        .chat-header h3 {
+            font-size: 1.2rem;
+        }
+        
+        .chat-close {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+        
+        .chat-close:hover {
+            background: rgba(255,255,255,0.1);
+        }
+        
+        .chat-messages {
+            height: 300px;
+            padding: 20px;
+            overflow-y: auto;
+            background: #f8f9fa;
+        }
+        
+        .message {
+            margin-bottom: 15px;
+            max-width: 80%;
+        }
+        
+        .message.user {
+            margin-left: auto;
+            background: var(--secondary);
+            color: white;
+            border-radius: 18px 18px 0 18px;
+            padding: 10px 15px;
+        }
+        
+        .message.agent {
+            background: #e9ecef;
+            color: var(--dark);
+            border-radius: 18px 18px 18px 0;
+            padding: 10px 15px;
+        }
+        
+        .message-system {
+            background: #dee2e6;
+            color: var(--gray);
+            border-radius: 18px 18px 18px 0;
+            padding: 10px 15px;
+            max-width: 100%;
+            text-align: center;
+            font-style: italic;
+            font-size: 0.9rem;
+        }
+        
+        .chat-input {
+            display: flex;
+            padding: 15px;
+            border-top: 1px solid #ddd;
+            background: white;
+        }
+        
+        .chat-input input {
+            flex: 1;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px 0 0 4px;
+            font-size: 1rem;
+        }
+        
+        .chat-input input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        
+        .chat-input button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0 20px;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .chat-toggle {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            cursor: pointer;
+            z-index: 999;
+            transition: all 0.3s ease;
+            border: 2px solid white;
+        }
+        
+        .chat-toggle:hover {
+            background: var(--accent);
+            transform: scale(1.1);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-toggle {
+                display: block;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                right: -100%;
+                flex-direction: column;
+                background: white;
+                width: 100%;
+                height: calc(100vh - 80px);
+                padding: 20px;
+                box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+                transition: right 0.3s;
+            }
+            
+            .nav-links.active {
+                right: 0;
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+            }
+            
+            .hero {
+                padding: 150px 0 80px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .chat-widget {
+                width: 100%;
+                bottom: 100px;
+                right: 0;
+            }
+            
+            .chat-toggle {
+                bottom: 190px;
+                right: 20px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .section {
+                padding: 50px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .hero {
+                padding: 120px 0 50px;
+            }
+            
+            .chat-widget {
+                bottom: 80px;
+            }
+            
+            .chat-toggle {
+                bottom: 140px;
+                right: 15px;
+            }
+        }
+        
+        /* Additional Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .service-card, .feature, .testimonial {
+            animation: fadeIn 0.6s ease forwards;
+        }
+        
+        .service-card:nth-child(1) { animation-delay: 0.1s; }
+        .service-card:nth-child(2) { animation-delay: 0.3s; }
+        .service-card:nth-child(3) { animation-delay: 0.5s; }
+        
+        .feature:nth-child(1) { animation-delay: 0.2s; }
+        .feature:nth-child(2) { animation-delay: 0.4s; }
+        .feature:nth-child(3) { animation-delay: 0.6s; }
+        .feature:nth-child(4) { animation-delay: 0.8s; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>Indus <span>Cover</span> Services</h1>
+                </div>
+                <div class="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#why-us">Why Us</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Protect Your Future with Indus Cover Services</h1>
+                <p>Comprehensive insurance and financial solutions across India. Trusted by thousands of customers since 2018.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-secondary">Get a Quote</a>
+                    <a href="#services" class="btn btn-accent">Our Services</a>
+                </div>
+            </div>
+        </div>
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPjxwYXRoIGQ9Ik0wIDBoMTAwVjBwYy0xLjEgMC0yLjEgMC4xLTQuMSAwLjUgMC41IDAgMS4xLTAuNSA0LjEgMHoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAuMSIvPjwvc3ZnPg==" alt="Pattern" class="hero-pattern">
+    </section>
+
+    <!-- Services Section -->
+<section class="section services" id="services">
+    <div class="container">
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <p>Comprehensive insurance and financial solutions for your needs</p>
+        </div>
+        <div class="services-grid">
+            <!-- Insurance Services -->
+            <div class="service-card">
+                <div class="service-icon" style="background: var(--primary);">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="service-content">
+                    <h3>Motor Insurance</h3>
+                    <p>Comprehensive vehicle insurance with cashback offers, quick claims processing, and 24/7 roadside assistance.</p>
+                    <a href="#contact" class="btn">Get Coverage</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon" style="background: var(--primary);">
+                    <i class="fas fa-home"></i>
+                </div>
+                <div class="service-content">
+                    <h3>Home Insurance</h3>
+                    <p>Protect your home and belongings against fire, theft, natural disasters, and more with our tailored policies.</p>
+                    <a href="#contact" class="btn">Secure Your Home</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon" style="background: var(--primary);">
+                    <i class="fas fa-umbrella"></i>
+                </div>
+                <div class="service-content">
+                    <h3>Life & Health Insurance</h3>
+                    <p>Comprehensive coverage for you and your family with flexible plans and affordable premiums.</p>
+                    <a href="#contact" class="btn">Protect Your Family</a>
+                </div>
+            </div>
+            <!-- Loan Services -->
+            <div class="service-card">
+                <div class="service-icon" style="background: var(--secondary);">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="service-content">
+                    <h3>Personal Loans</h3>
+                    <p>Quick and hassle-free personal loans for education, medical emergencies, weddings, and other needs. Flexible repayment terms and competitive interest rates.</p>
+                    <a href="#contact" class="btn btn-secondary">Apply Now</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon" style="background: var(--secondary);">
+                    <i class="fas fa-building"></i>
+                </div>
+                <div class="service-content">
+                    <h3>Housing Finance</h3>
+                    <p>Home loans for purchase, construction, and renovation with attractive interest rates, long repayment periods, and minimal documentation.</p>
+                    <a href="#contact" class="btn btn-secondary">Get Approved</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon" style="background: var(--secondary);">
+                    <i class="fas fa-car-side"></i>
+                </div>
+                <div class="service-content">
+                    <h3>Auto Loans</h3>
+                    <p>New and used vehicle financing with quick approval, low down payment options, and special offers for existing insurance customers.</p>
+                    <a href="#contact" class="btn btn-secondary">Drive Your Dream</a>
+                </div>
+            </div>
+        </div>
+        <!-- Service Benefits -->
+        <div style="text-align: center; margin-top: 50px; padding: 0 20px;">
+            <h3 style="color: var(--primary); margin-bottom: 20px;">Why Choose Our Financial Services?</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                <div style="background: white; padding: 20px; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <i class="fas fa-bolt" style="font-size: 2rem; color: var(--accent); margin-bottom: 10px;"></i>
+                    <h4>Quick Approval</h4>
+                    <p>Same-day loan approvals with minimal documentation</p>
+                </div>
+                <div style="background: white; padding: 20px; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <i class="fas fa-percent" style="font-size: 2rem; color: var(--accent); margin-bottom: 10px;"></i>
+                    <h4>Low Interest</h4>
+                    <p>Competitive rates starting from 8.99% p.a.</p>
+                </div>
+                <div style="background: white; padding: 20px; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <i class="fas fa-hand-holding-usd" style="font-size: 2rem; color: var(--accent); margin-bottom: 10px;"></i>
+                    <h4>Flexible EMIs</h4>
+                    <p>Repayment periods up to 84 months with no prepayment penalty</p>
+                </div>
+                <div style="background: white; padding: 20px; border-radius: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <i class="fas fa-users" style="font-size: 2rem; color: var(--accent); margin-bottom: 10px;"></i>
+                    <h4>Dedicated Support</h4>
+                    <p>Personal loan manager for each customer throughout the process</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section why-choose" id="why-us">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Indus Cover Services</h2>
+                <p>Experience the difference with our customer-focused approach</p>
+            </div>
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>Expert Team</h3>
+                    <p>Our experienced agents like Raziya, Selvi, and Lakshmi Priya provide personalized guidance with deep product knowledge.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-bullseye"></i>
+                    <h3>Tailored Solutions</h3>
+                    <p>We design insurance products specifically for your unique needs and budget requirements.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Trusted Network</h3>
+                    <p>Established relationships with top insurance providers for the best rates and coverage options.</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock assistance for claims, policy changes, and any questions you may have.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+                <p>Hear from our satisfied clients across India</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"It was wonderful experience throughout the registration process, the agent Raziya was so patient, explained the product and guided well for registration upto the payment process. Thank you!"</p>
+                    <div class="client">
+                        <div class="client-img"></div>
+                        <div class="client-info">
+                            <h4>Gopi Kannaiyanaidu</h4>
+                            <p>Motor Insurance Client</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p>"I wanted to express my heartfelt thanks for choosing Indus Cover Services for my vehicle insurance. Your exceptional coordination and expertise made the entire process seamless and rewarding. The cashback offer and additional features you included in my motor insurance policy exceeded my expectations! Your dedication to providing top-notch service is truly appreciated. Thanks again for your outstanding support, Selvi. You're an asset to the Indus Cover team!"</p>
+                    <div class="client">
+                        <div class="client-img"></div>
+                        <div class="client-info">
+                            <h4>Sethu Raman</h4>
+                            <p>Vehicle Insurance Customer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p>"Mrs. Lakshmi priya is good support to providing all kind of proposals and clarified all details very kind and polite approach. She have very good knowledge about insurance. Thanks 🙏"</p>
+                    <div class="client">
+                        <div class="client-img"></div>
+                        <div class="client-info">
+                            <h4>Gopi Krishnan</h4>
+                            <p>Insurance Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Ready to protect your future? Get in touch with our team.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Head Office</h4>
+                                <p>NO 56, 3rd Floor, 21st A Main, JP Nagar 2nd Phase, Marenahalli, Bengaluru 560078</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone Number</h4>
+                                <p>+91 96204 19103</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email Address</h4>
+                                <p>vijay@induscover.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="branches">
+                        <h3>Our Branches</h3>
+                        <div class="branch">
+                            <h4>Bangalore (Head Office)</h4>
+                            <p>No 56, 3rd Floor, 21st A Main, JP Nagar 2nd Phase, Marenahalli, Bengaluru 560078</p>
+                            <p>Contact Raghavendra Rao - 87922 02607</p>
+                        </div>
+                        <div class="branch">
+                            <h4>Mysore</h4>
+                            <p>5th Cross Rd, Block I, Block A, MUDA Employees Layout, Ramakrishnanagar, Mysuru, Karnataka 570022</p>
+                            <p>Contact Raghavendra Rao - 87922 02607</p>
+                        </div>
+                        <div class="branch">
+                            <h4>Chennai</h4>
+                            <p>11, Agaram Main Rd., Ranganatha Nagar, Indira Nagar, Selaiyur, Chennai, Tamil Nadu 600073</p>
+                            <p>Contact Santhosh Sankpal - 97413 10373</p>
+                        </div>
+                        <div class="branch">
+                            <h4>Pune</h4>
+                            <p>5 3rd Floor, Survey No 85/4, Road Azadnagar, Kothurd, Pune - 411038</p>
+                            <p>Contact Ajay Rao - 83103 34991</p>
+                        </div>
+                        <div class="branch">
+                            <h4>Cochin</h4>
+                            <p>A7 7th Floor, Heavenly Plaza, Civil Station Road, Vazhakkala, Kakkanad 682021</p>
+                            <p>Contact Swapna - 88914 62304</p>
+                        </div>
+                        <div class="branch">
+                            <h4>Loans</h4>
+                            <p>Contact Madhusudan - 96323 21743</p>
+                        </div>
+                    </div>
+                    <div class="business-hours">
+                        <h3>Business Hours</h3>
+                        <p>Monday - Saturday: 9:00 AM - 6:00 PM</p>
+                        <p>Sunday: 10:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="leadForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="branch">Preferred Branch</label>
+                            <select id="branch" name="branch" required>
+                                <option value="">Select a branch</option>
+                                <option value="bangalore">Bangalore (Head Office)</option>
+                                <option value="mysore">Mysore</option>
+                                <option value="chennai">Chennai</option>
+                                <option value="pune">Pune</option>
+                                <option value="cochin">Cochin</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service" required>
+                                <option value="">Select a service</option>
+                                <optgroup label="Insurance Products">
+                                <option value="motor">Motor Insurance</option>
+                                <option value="home">Home Insurance</option>
+                                <option value="life">Life & Health Insurance</option>
+                                </optgroup>
+                                <optgroup label="Loan Services">
+                                <option value="personal-loan">Personal Loan</option>
+                                <option value="housing-finance">Housing Finance</option>
+                                <option value="auto-loan">Auto Loan</option>
+                                </optgroup>
+                                <option value="other">Other Services</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-secondary">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Indus <span>Cover</span> Services</h3>
+                    <p>Providing comprehensive insurance solutions across India since 2018. Protecting your financial future with trusted expertise.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#why-us">Why Us</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Motor Insurance</a></li>
+                        <li><a href="#">Home Insurance</a></li>
+                        <li><a href="#">Life Insurance</a></li>
+                        <li><a href="#">Health Insurance</a></li>
+                        <li><a href="#">Shop Insurance</a></li>
+                        <li><a href="#">Personal Loans</a></li>
+                        <li><a href="#">Housing Finance</a></li>
+                        <li><a href="#">Auto Loans</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Claims Process</a></li>
+                        <li><a href="#">Policy Renewal</a></li>
+                        <li><a href="#">Customer Portal</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Indus Cover Services. All rights reserved. | Head Office: Bangalore</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Live Chat Widget -->
+    <div class="chat-toggle" id="chatToggle">
+        <i class="fas fa-comments"></i>
+    </div>
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header">
+            <h3>Indus Cover Support</h3>
+            <button class="chat-close" id="chatClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message system">Welcome! How can we help you today? Our agents are ready to assist with your insurance needs.</div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="chatInput" placeholder="Type your message...">
+            <button id="sendMessage">Send</button>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Navigation Toggle
+        const mobileToggle = document.querySelector('.mobile-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        
+        mobileToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+        
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    navLinks.classList.remove('active');
+                }
+            });
+        });
+        
+        // Form Submission
+        const leadForm = document.getElementById('leadForm');
+        
+        leadForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const branch = document.getElementById('branch').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+            
+            // In a real application, this would send data to a server
+            console.log('Lead captured:', { name, email, phone, branch, service, message });
+            
+            // Show success message
+            alert('Thank you for your inquiry, ' + name + '! Our team will contact you shortly from our ' + 
+                  (branch === 'bangalore' ? 'Bangalore' : 
+                   branch === 'mysore' ? 'Mysore' : 
+                   branch === 'chennai' ? 'Chennai' : 
+                   branch === 'pune' ? 'Pune' : 'Cochin') + ' branch.');
+            
+            // Reset form
+            leadForm.reset();
+        });
+        
+        // Live Chat Functionality
+        const chatToggle = document.getElementById('chatToggle');
+        const chatWidget = document.getElementById('chatWidget');
+        const chatClose = document.getElementById('chatClose');
+        const chatMessages = document.getElementById('chatMessages');
+        const chatInput = document.getElementById('chatInput');
+        const sendMessage = document.getElementById('sendMessage');
+        
+        // Toggle chat widget
+        chatToggle.addEventListener('click', () => {
+            chatWidget.style.display = 'flex';
+        });
+        
+        chatClose.addEventListener('click', () => {
+            chatWidget.style.display = 'none';
+        });
+        
+        // Send message
+        sendMessage.addEventListener('click', sendChatMessage);
+        
+        // Send on Enter key
+        chatInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendChatMessage();
+            }
+        });
+        
+        function sendChatMessage() {
+            const message = chatInput.value.trim();
+            if (message) {
+                // Add user message
+                addMessageToChat('user', message);
+                
+                // Clear input
+                chatInput.value = '';
+                
+                // Simulate agent response after a delay
+                setTimeout(() => {
+                    const responses = [
+                        'Thanks for reaching out! Our team will review your inquiry and contact you soon.',
+                        'One of our experienced agents will get back to you within 24 hours.',
+                        'We appreciate your interest in Indus Cover Services. A representative will call you shortly.',
+                        'Thank you for your message. Our support team is working on your request.'
+                    ];
+                    const randomResponse = responses[Math.floor(Math.random() * responses.length)];
+                    addMessageToChat('agent', randomResponse);
+                }, 1500);
+            }
+        }
+        
+        function addMessageToChat(type, text) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${type}`;
+            messageDiv.textContent = text;
+            chatMessages.appendChild(messageDiv);
+            
+            // Scroll to bottom
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+        
+        // Close chat when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!chatWidget.contains(e.target) && !chatToggle.contains(e.target)) {
+                chatWidget.style.display = 'none';
+            }
+        });
+        
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = 1;
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe elements for animation
+        document.querySelectorAll('.service-card, .feature, .testimonial').forEach(el => {
+            el.style.opacity = 0;
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
+```
